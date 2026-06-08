@@ -5,6 +5,7 @@ This approach was chosen intentionally to simulate a complex, real-world corpora
 .
 
 📊 Gen Digital Financial & Operational Dashboard (FY2022 - FY2024)
+
 📝 About the Project
 This project features an interactive analytical dashboard developed in Microsoft Power BI. It is designed to provide a comprehensive analysis of the financial and operational performance of Gen Digital (the multinational software company formed by the merger of NortonLifeLock and Avast) across the 2022–2024 fiscal years.
 
