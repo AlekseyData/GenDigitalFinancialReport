@@ -2,7 +2,7 @@
 Please note that the dataset used for this dashboard is a hybrid of real and synthetic data. While high-level financial figures (like overall revenue and GAAP income) reflect public reports, specific operational metrics (such as precise churn rates, granular product sales, active users by country, and threat data) have been synthesized or mocked. 
 
 This approach was chosen intentionally to simulate a complex, real-world corporate analytical environment while strictly maintaining data privacy and avoiding the disclosure of sensitive commercial information.
-.
+
 
 📊 Gen Digital Financial & Operational Dashboard (FY2022 - FY2024)
 
