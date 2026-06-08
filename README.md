@@ -47,11 +47,3 @@ Microsoft Power BI: For data visualization and interactive reporting.
 DAX (Data Analysis Expressions): (Optional: Keep this if you wrote custom measures to calculate ARPU, EBITDA, or churn rates).
 
 Power Query: (Optional: Keep this if you used it for cleaning and transforming the raw datasets).
-
-🚀 How to Use:
-Clone the repository to your local machine:
-git clone https://github.com/Your_Username/Your_Repository_Name.git
-
-Open the .pbix file using Microsoft Power BI Desktop.
-
-Interact with the built-in slicers and cross-filtering capabilities to drill down into specific fiscal years, regions, or product lines.
